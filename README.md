@@ -44,7 +44,7 @@ I started my journey with **C++** and **Python**, and along the way, I've explor
 
 ### ⚡ Fun Fact of the Day  
 <!--START_FUN_FACT-->
-> 💡 HTML is not a programming language — it’s a markup language.
+> 💡 The "404 Not Found" error refers to a missing web page, but some say it originated from Room 404 at CERN.
 <!--END_FUN_FACT-->
 
 ## 🌐 Socials:
