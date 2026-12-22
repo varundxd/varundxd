@@ -44,7 +44,7 @@ I started my journey with **C++** and **Python**, and along the way, I've explor
 
 ### ⚡ Fun Fact of the Day  
 <!--START_FUN_FACT-->
-> 💡 The term "debugging" was popularized by Grace Hopper.
+> 💡 Linux powers most of the world’s servers and smartphones (via Android).
 <!--END_FUN_FACT-->
 
 ## 🌐 Socials:
