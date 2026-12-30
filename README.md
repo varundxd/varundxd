@@ -44,7 +44,7 @@ I started my journey with **C++** and **Python**, and along the way, I've explor
 
 ### ⚡ Fun Fact of the Day  
 <!--START_FUN_FACT-->
-> 💡 "Hello, World!" was first used in a 1972 Bell Labs internal memo by Brian Kernighan.
+> 💡 Mark Zuckerberg built the first version of Facebook in just 2 weeks.
 <!--END_FUN_FACT-->
 
 ## 🌐 Socials:
